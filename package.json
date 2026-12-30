@@ -1,0 +1,19 @@
+{
+  "name": "delivery-metrics",
+  "version": "0.1.0",
+  "description": "Delivery metrics for an engineering team, read from git tags, an incident list and a pull request export. Team level only, with targets that fail when the evidence is missing.",
+  "type": "module",
+  "bin": { "delivery-metrics": "dist/cli.js" },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc -p tsconfig.build.json && vitest run"
+  },
+  "engines": { "node": ">=22" },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}

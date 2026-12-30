@@ -1,0 +1,13 @@
+{
+  "deploymentsPerWeekMin": 2,
+  "leadTimeMedianHoursMax": 48,
+  "leadTimeP90HoursMax": 168,
+  "changeFailureRateMax": 0.15,
+  "recoveryMedianHoursMax": 4,
+  "prCycleMedianHoursMax": 24,
+  "prFirstReviewMedianHoursMax": 4,
+  "prUnreviewedShareMax": 0,
+  "prOversizedShareMax": 0.2,
+  "reviewTopShareMax": 0.5,
+  "stalePrsMax": 2
+}

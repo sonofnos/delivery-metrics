@@ -1,0 +1,4 @@
+[
+  { "id": "INC-101", "startedAt": "2026-02-11T01:10:00Z", "resolvedAt": "2026-02-11T03:40:00Z", "causedBy": "v1.4.0" },
+  { "id": "INC-102", "startedAt": "2026-02-19T14:00:00Z", "resolvedAt": null }
+]
